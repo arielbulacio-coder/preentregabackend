@@ -1,0 +1,13 @@
+{
+  "name": "preentregabackend",
+  "version": "1.0.0",
+  "description": "Pre-entrega Proyecto Final - Node.js para TechLab",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
