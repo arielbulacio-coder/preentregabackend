@@ -3,7 +3,7 @@
 /**
  * TechLab - Proyecto Final Node.js
  * Pre-entrega: CLI de Gestión de Productos con FakeStore API
- * Autores: Ariel Bulacio & Antigravity (Google DeepMind)
+ * Autor: Ariel Bulacio
  */
 
 // No imports needed! Node 18+ has built-in global fetch, making this application zero-dependency.
